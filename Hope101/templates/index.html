@@ -1,0 +1,64 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope101</title>
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">Hope101</div>
+        <nav class="nav">
+            <a href="{% url 'index' %}">Home</a>
+            <a href="{% url 'aboutus' %}">About Us</a>
+            <a href="{% url 'contactus' %}">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">A place to breathe, rebuild, and begin again</p>
+                <h1>Welcome to Hope101</h1>
+                <h2>Practical steps toward a brighter tomorrow</h2>
+                <p class="lede">
+                    Find support, guidance, and real stories that turn hard moments into forward motion.
+                    You are not alone, and you do not have to figure it all out at once.
+                </p>
+                <div class="cta-row">
+                    <a class="button primary" href="{% url 'aboutus' %}">Discover Our Mission</a>
+                    <a class="button ghost" href="{% url 'contactus' %}">Talk With Us</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="{% static 'images/1.jpg' %}" alt="Hope101 community gathering">
+            </div>
+        </section>
+
+        <section class="highlights">
+            <div class="card">
+                <h3>Guided Pathways</h3>
+                <p>Small, doable steps you can start today, designed to build confidence and clarity.</p>
+            </div>
+            <div class="card">
+                <h3>Real Connection</h3>
+                <p>Stories and support from people who have been there and know the way forward.</p>
+            </div>
+            <div class="card">
+                <h3>Tools That Stick</h3>
+                <p>Practical resources you can keep using, even when life gets complicated.</p>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <img src="{% static 'images/2.jpg' %}" alt="Hope101 volunteers">
+            <div class="quote">
+                <p>“Hope101 reminded me that progress is possible, even when it feels far away.”</p>
+                <span>— Community Member</span>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
